@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/saurabh24thakur/leetcode/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/saurabh24thakur/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/saurabh24thakur/leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [0743-network-delay-time](https://github.com/saurabh24thakur/leetcode/tree/master/0743-network-delay-time) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -459,6 +460,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/saurabh24thakur/leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/saurabh24thakur/leetcode/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/saurabh24thakur/leetcode/tree/master/0543-diameter-of-binary-tree) |
+| [0743-network-delay-time](https://github.com/saurabh24thakur/leetcode/tree/master/0743-network-delay-time) |
 | [0841-keys-and-rooms](https://github.com/saurabh24thakur/leetcode/tree/master/0841-keys-and-rooms) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/saurabh24thakur/leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Binary Tree
@@ -492,11 +494,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/saurabh24thakur/leetcode/tree/master/0279-perfect-squares) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/saurabh24thakur/leetcode/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0322-coin-change](https://github.com/saurabh24thakur/leetcode/tree/master/0322-coin-change) |
+| [0743-network-delay-time](https://github.com/saurabh24thakur/leetcode/tree/master/0743-network-delay-time) |
 | [0841-keys-and-rooms](https://github.com/saurabh24thakur/leetcode/tree/master/0841-keys-and-rooms) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/saurabh24thakur/leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Graph Theory
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/saurabh24thakur/leetcode/tree/master/0743-network-delay-time) |
 | [0841-keys-and-rooms](https://github.com/saurabh24thakur/leetcode/tree/master/0841-keys-and-rooms) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -562,4 +566,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/saurabh24thakur/leetcode/tree/master/0322-coin-change) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/saurabh24thakur/leetcode/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/saurabh24thakur/leetcode/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
